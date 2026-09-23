@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or the accompanying reference results, please cite
+  the associated manuscript.
+type: software
+title: >-
+  MATLAB code for nonconvex regularization in weak-form sparse identification
+  of nonlinear dynamics
+version: 1.1.0
+date-released: 2026-09-23
+license: MIT
+repository-code: https://github.com/smallFF/weak-form-proximal-selection
+url: https://github.com/smallFF/weak-form-proximal-selection
+authors:
+  - family-names: Jiang
+    given-names: Feng
+  - family-names: Du
+    given-names: Lin
+  - family-names: Miao
+    given-names: Yuchen
+  - family-names: Yuan
+    given-names: Ming
+  - family-names: Grebogi
+    given-names: Celso
+  - family-names: Deng
+    given-names: Zichen
+preferred-citation:
+  type: article
+  title: >-
+    Nonconvex Regularization for Weak-Form Sparse Identification of Nonlinear
+    Dynamics: Proximal Analysis and Model Assessment
+  authors:
+    - family-names: Jiang
+      given-names: Feng
+    - family-names: Du
+      given-names: Lin
+    - family-names: Miao
+      given-names: Yuchen
+    - family-names: Yuan
+      given-names: Ming
+    - family-names: Grebogi
+      given-names: Celso
+    - family-names: Deng
+      given-names: Zichen

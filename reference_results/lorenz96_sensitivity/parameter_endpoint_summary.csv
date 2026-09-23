@@ -1,0 +1,7 @@
+Method,StateEquationCount,MinimumGridSelectionCount,MaximumGridSelectionCount,InteriorSelectionCount
+WF-PG-L1,480,48,14,418
+WF-PG-L1/2,480,158,0,322
+WF-PG-Log,480,56,12,412
+WF-PG-Rat,480,57,12,411
+WF-PG-ArcTan,480,57,13,410
+WF-PG-S-ArcTan,480,54,15,411

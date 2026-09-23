@@ -1,0 +1,7 @@
+Method,PathPointCount,StoppingCriterionMetCount,StoppingCriterionMetFraction,IterationLimitCount,SelectedStateEquationCount,SelectedStoppingCriterionUnmetCount,ConvergedOnlySelectionUnavailableCount,ConvergedOnlySupportChangeCount,MaximumPathIterations,MaximumPathStationarityBound
+WF-PG-L1,2400,2400,1,0,480,0,0,0,79123,5.12206171074689e-05
+WF-PG-L1/2,2400,2400,1,0,480,0,0,0,22506,3.4662571849273e-05
+WF-PG-Log,2400,2400,1,0,480,0,0,0,84329,5.47749931842058e-05
+WF-PG-Rat,2400,2400,1,0,480,0,0,0,85195,5.51383954422767e-05
+WF-PG-ArcTan,2400,2400,1,0,480,0,0,0,86840,5.59356613163338e-05
+WF-PG-S-ArcTan,2400,2400,1,0,480,0,0,0,91123,5.38820329481978e-05
